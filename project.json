@@ -1,0 +1,14 @@
+{
+  "mode": "cloud",
+  "title": "Web Traffic & Capacity Forecaster",
+  "decision": "Capacity planners can replay traffic forecasts, add headroom, and compare spare-versus-insufficient capacity outcomes.",
+  "source": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/",
+  "files": [
+    "wikimedia-response.txt"
+  ],
+  "limits": [
+    "Real hourly public pageviews in October\u2013November 2026, with the last 15 days held out. Pageviews are a workload proxy, not CPU, latency or cloud bill data.",
+    "Transparent capacity scenario: one slot handles 1,000,000 pageviews per hour; allocate the ceiling of predicted views plus 15% headroom. This is a scenario assumption, not a benchmark of cloud instances.",
+    "No instantaneous autoscaling, cache-hit telemetry, cost savings or latency SLA claims. Compare shortage hours and unused slot-equivalent hours during historical replay."
+  ]
+}

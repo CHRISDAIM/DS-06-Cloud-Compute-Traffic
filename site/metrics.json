@@ -1,0 +1,38 @@
+{
+  "metric": "MAE (lower is better)",
+  "baseline": "lag 168 time steps",
+  "scores": {
+    "model": {
+      "mae": 476833.6590588211,
+      "wape": 0.06305367582756632,
+      "peak_f1": 0.4166666666666667,
+      "proxy_capacity_shortage_hours": 0,
+      "proxy_unused_slot_equivalent_hours": 764.555749
+    },
+    "baseline": {
+      "mae": 405151.2527777778,
+      "wape": 0.05357481643432191,
+      "peak_f1": 0.27586206896551724,
+      "proxy_capacity_shortage_hours": 0,
+      "proxy_unused_slot_equivalent_hours": 683.555749
+    }
+  },
+  "model_minus_baseline_mae_95pct_circular_block_bootstrap": [
+    -27181.240076610633,
+    161544.82619903545
+  ],
+  "weather_lag24_used": false,
+  "observed_mae_by_calendar_month": {
+    "2026-11": 476833.6590588212
+  },
+  "train_rows": 936,
+  "test_rows": 360,
+  "train_first": "2026-10-08 00:00:00",
+  "train_last": "2026-11-15 23:00:00",
+  "test_first": "2026-11-16 00:00:00",
+  "test_last": "2026-11-30 23:00:00",
+  "unique_series": 1,
+  "source_sha256": {
+    "wikimedia-response.txt": "7eb29a718e5780950482d9b47eea96a1fa2e4d8d0b34fc4c16bf28ac6e7eb787"
+  }
+}
